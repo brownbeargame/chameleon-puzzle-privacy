@@ -1,156 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Account Deletion - Chameleon Puzzle</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-      max-width: 760px;
-      margin: 40px auto;
-      padding: 20px;
-      line-height: 1.7;
-      color: #333;
-      background: #f8f9fa;
-    }
-
-    .container {
-      background: #fff;
-      padding: 40px;
-      border-radius: 12px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-    }
-
-    h1 {
-      font-size: 28px;
-      color: #1a1a1a;
-      margin-bottom: 10px;
-      border-bottom: 2px solid #eaeaea;
-      padding-bottom: 15px;
-    }
-
-    p {
-      font-size: 15px;
-      color: #555;
-    }
-
-    h2 {
-      font-size: 18px;
-      margin-top: 0;
-      color: #2c3e50;
-      display: flex;
-      align-items: center;
-    }
-
-    .box {
-      background: #fdfdfd;
-      padding: 22px;
-      border-radius: 8px;
-      margin-top: 20px;
-      border: 1px solid #eef0f2;
-    }
-
-    .box-highlight {
-      border-left: 4px solid #0b57d0;
-      background: #f4f8ff;
-    }
-
-    .email-container {
-      background: #eef4ff;
-      padding: 12px 18px;
-      border-radius: 6px;
-      display: inline-block;
-      margin: 10px 0;
-    }
-
-    .email {
-      font-weight: bold;
-      color: #0b57d0;
-      font-size: 16px;
-      text-decoration: none;
-    }
-
-    ul {
-      padding-left: 20px;
-      margin-bottom: 0;
-    }
-
-    li {
-      margin-bottom: 8px;
-      font-size: 15px;
-      color: #444;
-    }
-
-    .small {
-      font-size: 13px;
-      color: #888;
-      margin-top: 40px;
-      text-align: center;
-      border-top: 1px solid #eaeaea;
-      padding-top: 20px;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Deletion - Chameleon Puzzle</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            max-width: 760px;
+            margin: 40px auto;
+            padding: 20px;
+            line-height: 1.7;
+            color: #333;
+            background: #f8f9fa;
+        }
+        .container {
+            padding: 40px;
+            border-radius: 12px;
+            background: #fff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        h1 {
+            padding-bottom: 15px;
+            border-bottom: 2px solid #eaeaea;
+            color: #1a1a1a;
+            font-size: 28px;
+        }
+        h2 {
+            margin-top: 28px;
+            color: #2c3e50;
+            font-size: 18px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        a {
+            color: #0b57d0;
+        }
+        .small {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eaeaea;
+            color: #777;
+            font-size: 13px;
+        }
+    </style>
 </head>
-
 <body>
+    <div class="container">
+        <h1>ACCOUNT DELETION &amp; DATA REMOVAL</h1>
+        <p>
+            This page explains how users of <strong>Chameleon Puzzle</strong> can request deletion of their game
+            account and associated data. The Service is operated by CHIEH JO HUANG, an individual developer operating
+            under the name &ldquo;BrownBear Game,&rdquo; Taiwan.
+        </p>
 
-<div class="container">
-  <h1>Account Deletion & Data Removal</h1>
+        <h2>How to Request Account Deletion</h2>
+        <ul>
+            <li><strong>In the game:</strong> Open <strong>Settings</strong>, select <strong>Delete Account</strong>, and confirm the request.</li>
+            <li><strong>By email:</strong> Send a deletion request to <a href="mailto:brownbear8216@gmail.com">brownbear8216@gmail.com</a>.</li>
+        </ul>
+        <p>
+            If you submit the request by email, please write from the email address linked to the account where possible
+            and include your in-game user ID or linked Google or Apple sign-in email. We may request additional
+            information reasonably necessary to verify that you control the account.
+        </p>
 
-  <p>
-    At <strong>BrownBear Game</strong>, we value your privacy and control over your personal data. This page provides clear instructions on how users of the mobile game <strong>Chameleon Puzzle</strong> can request the permanent deletion of their account and all associated data.
-  </p>
+        <h2>Data Deleted or De-identified</h2>
+        <p>After verifying and processing the request, we will delete or de-identify data used to provide the account, including:</p>
+        <ul>
+            <li>The Chameleon Puzzle account and Firebase Authentication link;</li>
+            <li>Account identifiers and profile information;</li>
+            <li>Saved game progress, levels, scores, medals, rankings, boosters, avatars, virtual items, and account-based entitlements;</li>
+            <li>Active push-notification tokens associated with the account; and</li>
+            <li>Other account-linked service data that we are not required or permitted to retain.</li>
+        </ul>
 
-  <div class="box box-highlight">
-    <h2>How to Request Account Deletion</h2>
-    <p>You can fully delete your account and associated historical data through either of the following methods:</p>
-    <ul>
-      <li><strong>In-Game Feature (Recommended):</strong> Navigate to the game <strong>Settings</strong> menu, tap <strong>"Delete Account"</strong>, and confirm your request. This process instantly initiates the account deletion workflow.</li>
-      <li><strong>Email Request:</strong> If you have already uninstalled the application, you can submit a deletion request by contacting our support team via email.</li>
-    </ul>
-  </div>
+        <h2>Limited Data We May Retain</h2>
+        <p>
+            To meet refund, transaction-reconciliation, tax, fraud-prevention, information-security, or legal-dispute
+            obligations, we may retain the minimum transaction and audit records necessary for as long as those
+            obligations or a related claim apply. Such retained records will be separated from active player accounts
+            and will not be used for game operations, analytics, advertising, or marketing.
+        </p>
+        <p>
+            Google Play, Apple, Firebase, AdMob, or another service provider may independently retain certain payment,
+            security, diagnostic, or compliance records under its own policies and legal obligations. De-identified or
+            aggregate information that can no longer reasonably be linked to you may also be retained.
+        </p>
 
-  <div class="box">
-    <h2>Submit via Email</h2>
-    <p>Please send your deletion request from the email address associated with your game account to:</p>
-    <div class="email-container">
-      <a href="mailto:brownbear8216@gmail.com" class="email">brownbear8216@gmail.com</a>
+        <h2>Timing and Effect of Deletion</h2>
+        <p>
+            In-game requests begin processing after you confirm the deletion action. Email requests begin processing
+            after account ownership is verified. We will complete the request within the period required by applicable
+            law. Residual copies may remain temporarily in secured backups until they are overwritten through the normal
+            backup-rotation process.
+        </p>
+        <p>
+            Account deletion is irreversible. You may permanently lose game progress, virtual items, and access to
+            entitlements associated only with the deleted account. Deleting the game account does not automatically
+            delete your Google, Apple, or app-store account.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+            Email: <a href="mailto:brownbear8216@gmail.com">brownbear8216@gmail.com</a><br>
+            Privacy Policy: <a href="https://brownbeargame.github.io/chameleon-puzzle-privacy/">https://brownbeargame.github.io/chameleon-puzzle-privacy/</a>
+        </p>
+
+        <p class="small">Last updated August 13, 2026</p>
     </div>
-    <p><em>To help us verify ownership and process your request securely, please include your <strong>in-game User ID (UID)</strong> or the <strong>linked login email</strong> (Google or Apple Sign-In).</em></p>
-  </div>
-
-  <div class="box">
-    <h2>Types of Data That Will Be Deleted</h2>
-    <p>Upon confirmation, the following data elements will be permanently deleted and purged from our systems:</p>
-    <ul>
-      <li>Firebase Authentication credentials and account links (Google / Apple Sign-In tokens)</li>
-      <li>Your unique user identifier (UID)</li>
-      <li>All saved game progress, levels unlocked, and in-game statistics</li>
-      <li>Associated device tokens, language settings, and temporary app diagnostics</li>
-    </ul>
-  </div>
-
-  <div class="box">
-    <h2>Data Retention & Compliance Notes</h2>
-    <ul>
-      <li><strong>Anonymized Data:</strong> Standard aggregate, non-personally identifiable analytics data (e.g., general crash logs) may be retained to optimize gameplay for other users, as it cannot be linked back to you.</li>
-      <li><strong>Financial Records:</strong> Transaction IDs and purchase histories are processed and maintained securely by Apple App Store or Google Play. We retain minimal receipt tokens only where strictly required for financial compliance, tax regulations, or fraud prevention.</li>
-    </ul>
-  </div>
-
-  <div class="box">
-    <h2>Processing and Timeframe</h2>
-    <p>
-      Requests initiated through the in-game feature are processed immediately. Email deletion requests are processed after ownership verification, typically within <strong>7 business days</strong>. Once finalized, this action is irreversible, and your game progress cannot be recovered.
-    </p>
-  </div>
-
-  <p class="small">
-    Last Updated: May 28, 2026<br>
-    This data deletion policy complies with the Google Play Developer Program Policies and the Apple App Store Review Guidelines regarding user data control.
-  </p>
-</div>
-
 </body>
 </html>
