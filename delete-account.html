@@ -37,6 +37,16 @@
         a {
             color: #0b57d0;
         }
+        .request-link {
+            display: inline-block;
+            margin: 8px 0;
+            padding: 10px 16px;
+            border-radius: 8px;
+            color: #fff;
+            background: #0b57d0;
+            font-weight: 600;
+            text-decoration: none;
+        }
         .small {
             margin-top: 40px;
             padding-top: 20px;
@@ -44,11 +54,20 @@
             color: #777;
             font-size: 13px;
         }
+        @media (max-width: 600px) {
+            body {
+                margin: 0;
+                padding: 12px;
+            }
+            .container {
+                padding: 24px 18px;
+            }
+        }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>ACCOUNT DELETION &amp; DATA REMOVAL</h1>
+        <h1>DELETE YOUR CHAMELEON PUZZLE ACCOUNT</h1>
         <p>
             This page explains how users of <strong>Chameleon Puzzle</strong> can request deletion of their game
             account and associated data. The Service is operated by CHIEH JO HUANG, an individual developer operating
@@ -58,12 +77,16 @@
         <h2>How to Request Account Deletion</h2>
         <ul>
             <li><strong>In the game:</strong> Open <strong>Settings</strong>, select <strong>Delete Account</strong>, and confirm the request.</li>
-            <li><strong>By email:</strong> Send a deletion request to <a href="mailto:brownbear8216@gmail.com">brownbear8216@gmail.com</a>.</li>
+            <li><strong>By email:</strong> Use the request link below if you cannot access the game.</li>
         </ul>
         <p>
+            <a class="request-link" href="mailto:brownbear8216@gmail.com?subject=Chameleon%20Puzzle%20Account%20Deletion%20Request">Request deletion by email</a>
+        </p>
+        <p>
             If you submit the request by email, please write from the email address linked to the account where possible
-            and include your in-game user ID or linked Google or Apple sign-in email. We may request additional
-            information reasonably necessary to verify that you control the account.
+            and include your in-game user ID, if available, or linked Google or Apple sign-in email. Do not send a
+            password, sign-in token, purchase token, or full payment information. We may request additional information
+            reasonably necessary to verify that you control the account.
         </p>
 
         <h2>Data Deleted or De-identified</h2>
@@ -72,21 +95,32 @@
             <li>The Chameleon Puzzle account and Firebase Authentication link;</li>
             <li>Account identifiers and profile information;</li>
             <li>Saved game progress, levels, scores, medals, rankings, boosters, avatars, virtual items, and account-based entitlements;</li>
-            <li>Active push-notification tokens associated with the account; and</li>
+            <li>Account-linked advertising-reward, reservation, and booster-operation records; and</li>
             <li>Other account-linked service data that we are not required or permitted to retain.</li>
         </ul>
+        <p>
+            When deletion succeeds through the in-game flow, the app also clears its local player-data cache, queued
+            failed requests, game settings, and local notification preferences on that device. An email request deletes
+            server-side account data but cannot erase data stored only on a device you control; uninstall the app or
+            clear its app data to remove those local copies.
+        </p>
 
         <h2>Limited Data We May Retain</h2>
         <p>
             To meet refund, transaction-reconciliation, tax, fraud-prevention, information-security, or legal-dispute
-            obligations, we may retain the minimum transaction and audit records necessary for as long as those
-            obligations or a related claim apply. Such retained records will be separated from active player accounts
-            and will not be used for game operations, analytics, advertising, or marketing.
+            obligations, we retain the minimum necessary transaction and audit records for at least five years after
+            the end of the transaction year. We may retain them longer while a refund, chargeback, dispute, tax,
+            security, or other legal matter remains unresolved. Such retained records are separated from active player
+            accounts by removing the active account UID and are not used for game operations, analytics, advertising,
+            or marketing. They are deleted after the retention period ends and no unresolved matter requires continued
+            retention.
         </p>
         <p>
             Google Play, Apple, Firebase, AdMob, or another service provider may independently retain certain payment,
             security, diagnostic, or compliance records under its own policies and legal obligations. De-identified or
-            aggregate information that can no longer reasonably be linked to you may also be retained.
+            aggregate information that can no longer reasonably be linked to you may also be retained. Provider-hosted
+            analytics or crash records that remain identifiable may require additional processing time through the
+            provider's deletion systems.
         </p>
 
         <h2>Timing and Effect of Deletion</h2>
@@ -99,7 +133,7 @@
         <p>
             Account deletion is irreversible. You may permanently lose game progress, virtual items, and access to
             entitlements associated only with the deleted account. Deleting the game account does not automatically
-            delete your Google, Apple, or app-store account.
+            delete your Google, Apple, or app-store account, and it does not itself request an app-store refund.
         </p>
 
         <h2>Contact</h2>
@@ -108,7 +142,7 @@
             Privacy Policy: <a href="https://brownbeargame.github.io/chameleon-puzzle-privacy/">https://brownbeargame.github.io/chameleon-puzzle-privacy/</a>
         </p>
 
-        <p class="small">Last updated August 13, 2026</p>
+        <p class="small">Last updated August 25, 2026</p>
     </div>
 </body>
 </html>
